@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:black;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+#loginBox{
+    margin-top:150px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    cursor:pointer;
+    border:none;
+    background:red;
+    color:white;
+    border-radius:5px;
+}
+
+video{
+    display:none;
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+}
+</style>
+
+</head>
+<body>
+
+<div id="loginBox">
+    <h2>Login Required</h2>
+    <p>Click continue to verify</p>
+    <button onclick="playVideo()">Continue</button>
+</div>
+
+<video id="myVideo" src="scary.mp4"></video>
+
+<script>
+function playVideo(){
+    document.getElementById("loginBox").style.display="none";
+    var video = document.getElementById("myVideo");
+    video.style.display="block";
+    video.play();
+}
+</script>
+
+</body>
+</html>
